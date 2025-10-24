@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .cont {
+        background-color: rgb(255, 255, 255);
+        display: flex;
+        flex-direction: column;
+        width: 1600px;
+        height: 1600px;
+      }
+      .header {
+        background-color: rgb(179, 179, 179);
+        position: fixed;
+        display: flex;
+        flex-direction: row;
+        width: 1000px;
+        height: 50px;
+        padding: 10px;
+        justify-content: start;
+        align-items: center;
+        color: rgb(0, 0, 0);
+        border-radius: 20px;
+        margin-left: 250px;
+        gap: 40px;
+      }
+      .other {
+        display: grid;
+        grid-template-columns: repeat(6);
+        grid-template-rows: repeat(5);
+        gap: 5px;
+        margin-top: 100px;
+        margin-left: 115px;
+      }
+      .ima {
+        width: 200px;
+        height: 300px;
+        border-radius: 15px;
+      }
+      .one {
+        grid-row: 1/2;
+        grid-column: 1/2;
+      }
+      .two {
+        grid-row: 1/2;
+        grid-column: 2/3;
+        margin-top: 30px;
+      }
+      .three {
+        grid-row: 1/2;
+        grid-column: 3/4;
+        margin-top: 40px;
+      }
+      .four {
+        grid-row: 1/2;
+        grid-column: 4/5;
+        margin-top: 50px;
+      }
+      .five {
+        grid-row: 1/2;
+        grid-column: 5/6;
+        margin-top: 10px;
+      }
+      .six {
+        grid-row: 1/2;
+        grid-column: 6/7;
+        margin-top: 35px;
+      }
+      .seven {
+        grid-row: 2/3;
+        grid-column: 1/2;
+      }
+      .eight {
+        grid-row: 2/3;
+        grid-column: 2/3;
+        margin-top: 30px;
+      }
+      .nine {
+        grid-row: 2/3;
+        grid-column: 3/4;
+        margin-top: 40px;
+      }
+      .ten {
+        grid-row: 2/3;
+        grid-column: 4/5;
+        margin-top: 50px;
+      }
+      .eleven {
+        grid-row: 2/3;
+        grid-column: 5/6;
+      }
+      .twelf {
+        grid-row: 2/3;
+        grid-column: 6/7;
+        margin-top: 35px;
+      }
+      .onet {
+        grid-row: 3/4;
+        grid-column: 1/2;
+      }
+      .twot {
+        grid-row: 3/4;
+        grid-column: 2/3;
+        margin-top: 30px;
+      }
+      .threet {
+        grid-row: 3/4;
+        grid-column: 3/4;
+        margin-top: 40px;
+      }
+      .fourt {
+        grid-row: 3/4;
+        grid-column: 4/5;
+        margin-top: 50px;
+      }
+      .fivet {
+        grid-row: 3/4;
+        grid-column: 5/6;
+      }
+      .sixt {
+        grid-row: 3/4;
+        grid-column: 6/7;
+        margin-top: 35px;
+      }
+      .sevent {
+        grid-row: 4/5;
+        grid-column: 1/2;
+      }
+      .eightt {
+        grid-row: 4/5;
+        grid-column: 2/3;
+        margin-top: 30px;
+      }
+      .ninet {
+        grid-row: 4/5;
+        grid-column: 3/4;
+        margin-top: 40px;
+      }
+      .tent {
+        grid-row: 4/5;
+        grid-column: 4/5;
+        margin-top: 50px;
+      }
+      .elevent {
+        grid-row: 4/5;
+        grid-column: 5/6;
+      }
+      .twelft {
+        grid-row: 4/5;
+        grid-column: 6/7;
+        margin-top: 35px;
+      }
+      .seveny {
+        grid-row: 4/5;
+        grid-column: 1/2;
+      }
+      .eighty {
+        grid-row: 4/5;
+        grid-column: 2/3;
+        margin-top: 30px;
+      }
+      .niney {
+        grid-row: 4/5;
+        grid-column: 3/4;
+        margin-top: 40px;
+      }
+      .teny {
+        grid-row: 4/5;
+        grid-column: 4/5;
+        margin-top: 50px;
+      }
+      .eleveny {
+        grid-row: 4/5;
+        grid-column: 5/6;
+      }
+      .twelfy {
+        grid-row: 4/5;
+        grid-column: 6/7;
+        margin-top: 35px;
+      }
+      .imo {
+        width: 46px;
+        height: 46px;
+      }
+      .pre {
+        display: flex;
+        flex-direction: row;
+      }
+      .left {
+        width: 100px;
+        height: 1000px;
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: center;
+        padding: 5px;
+        position: fixed;
+        background-color: rgb(255, 255, 255);
+        border: 1px solid black;
+        gap: 10px;
+      }
+      .immo {
+        margin-top: 400px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cont">
+      <div class="header">
+        <img class="imo" src="211817_search_strong_icon.svg" alt="" />
+        <h3>search</h3>
+      </div>
+      <div class="pre">
+        <div class="left">
+          <img
+            class="imo"
+            src="5296503_inspiration_pin_pinned_pinterest_social network_icon.svg"
+            alt=""
+          />
+          <img class="imo" src="9104258_home_house_homepage_icon.svg" alt="" />
+          <img class="imo" src="9055527_bxs_food_menu_icon.svg" alt="" />
+          <img
+            class="imo"
+            src="1904677_add_addition_calculate_charge_create_icon.svg"
+            alt=""
+          />
+          <img class="imo" src="8541621_bell_alert_icon.svg" alt="" />
+          <img
+            class="imo"
+            src="9004763_chat_message_communication_bubble_icon.svg"
+            alt=""
+          />
+          <img
+            class="imo immo"
+            src="3844439_gear_setting_settings_wheel_icon.svg"
+            alt=""
+          />
+        </div>
+        <div class="other">
+          <img class="ima one" src="Lookism.jpg" alt="" />
+          <img class="ima two" src="Jack🤍.jpg" alt="" />
+          <img class="ima three" src="Lookism update.jpg" alt="" />
+          <img class="ima four" src="sunny shadow slave.jpg" alt="" />
+          <img class="ima five" src="Sunless shadow slave.jpg" alt="" />
+          <img class="ima six" src="SPIDER-MAN 2099.jpg" alt="" />
+          <img class="ima seven" src="Spartan Warrior.jpg" alt="" />
+          <img class="ima eight" src="☥.jpg" alt="" />
+          <img class="ima nine" src="Jonggun.jpg" alt="" />
+          <img class="ima ten" src="HARRY POTTER | ICONS.jpg" alt="" />
+          <img class="ima eleven" src="emma watson pfp 🍓.jpg" alt="" />
+          <img class="ima twelf" src="Sfondi.jpg" alt="" />
+          <img class="ima onet" src="monkey ＆loong , shengun _.jpg" alt="" />
+          <img class="ima twot" src="Super Boy Prime.jpg" alt="" />
+          <img
+            class="ima threet"
+            src="Wally West Wallpaper (Comic).jpg"
+            alt=""
+          />
+          <img
+            class="ima fourt"
+            src="Marvel Comics Gorr The God Butcher.jpg"
+            alt=""
+          />
+          <img
+            class="ima fivet"
+            src="DC Comics (Aquaman - Throne of Atlantis)  MightyPrint™ Wall Art MP17240438.jpg"
+            alt=""
+          />
+          <img
+            class="ima sixt"
+            src="Black Panther «T'Challa» By Ken Lashley.jpg"
+            alt=""
+          />
+          <img
+            class="ima sevent"
+            src="Black Panther «T'Challa» By Ken Lashley.jpg"
+            alt=""
+          />
+          <img
+            class="ima eightt"
+            src="Black Panther «T'Challa» By Ken Lashley.jpg"
+            alt=""
+          />
+          <img
+            class="ima ninet"
+            src="Black Panther «T'Challa» By Ken Lashley.jpg"
+            alt=""
+          />
+          <img class="ima tent" src="Tanos regulador astral.jpg" alt="" />
+          <img class="ima elevent" src="🇰🇿.jpg" alt="" />
+          <img
+            class="ima twelft"
+            src="Black Panther «T'Challa» By Ken Lashley.jpg"
+            alt=""
+          />
+          <img class="ima seveny" src="🫦.jpg" alt="" />
+          <img class="ima eighty" src="Batman Next Gen.jpg" alt="" />
+          <img class="ima niney" src="Tanos regulador astral.jpg" alt="" />
+          <img class="ima teny" src="Cr7.jpg" alt="" />
+          <img class="ima eleveny" src="" alt="" />
+          <img
+            class="ima twelfy"
+            src="Milan - Kakà and Shevshenko - Wallpaper.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
